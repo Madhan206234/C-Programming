@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+    float principal_amount, rate_of_interest, time;
+    float simple_interest;
+
+    printf("Enter the principal amount, rate of interest & time: ");
+    scanf("%f %f %f", &principal_amount, &rate_of_interest, &time);
+    
+    simple_interest = (principal_amount * rate_of_interest * time)/100;
+    printf("%g\n", simple_interest);
+    
+    return 0;
+}
