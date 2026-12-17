@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main()
+{
+    int number;
+    printf("Enter a number: ");
+    scanf("%d", &number);
+
+    if(number >= 50 && number <= 100)
+    {
+        printf("%d is in range", number);
+    }
+
+    else 
+    {
+        printf("%d is not in range", number);
+    }
+
+    return 0;
+}
