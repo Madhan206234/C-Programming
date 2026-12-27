@@ -1,0 +1,35 @@
+#include<stdio.h>
+int main()
+{
+    int number1, number2, output;
+    char operator;
+    //printf("Enter number1 operator and number2: ");
+    scanf("%d %c %d", &number1, &operator, &number2);
+    
+    switch (operator)
+    {
+        case '+':
+               output = number1 + number2;
+               printf("Output: %d", output);
+               break;
+        
+        case '-':
+             output = number1 - number2;
+             printf("Output: %d", output);
+             break;
+        
+        case '*':
+             output =  number1 * number2;
+             printf("Output: %d", output);
+             break;
+        
+        case '/':
+             output =  number1 / number2;
+             printf("Output: %d", output);
+             break;
+        
+        default:
+            printf("Invalid operation!\n");
+    }
+    return 0;
+}
