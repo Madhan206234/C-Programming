@@ -1,0 +1,35 @@
+#include<stdio.h>
+int main()
+{
+    int i, j, number;
+    printf("Enter the number: ");
+    scanf("%d", &number);
+    
+    for(i = number; i >= 1; i--)
+    {
+        for(j = number; j > i; j--)
+        {
+        }
+        
+        for(j = i; j <= number; j++)
+        {
+            printf("%d ", j);
+        }
+        printf("\n");
+    }
+    
+    for(i = 2; i <= number; i++)
+    {
+        for(j = number; j > i; j--)
+        {
+    
+        }
+        for(j = i; j <= number; j++)
+        {
+            printf("%d ", j);
+        }
+        
+        printf("\n");
+    }
+    return 0;
+}
