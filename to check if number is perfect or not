@@ -1,0 +1,39 @@
+#include<stdio.h>
+int main()
+{
+    int number, number2=0;
+    //printf("Enter a number: ");
+    scanf("%d", &number);
+    
+    if (number > 0)
+    {
+        for (int i =1; i<=number/2; i++)
+        {
+            if(number%i==0)
+            {
+        
+                number2+=i;
+                
+            }
+            
+        }
+       // printf("%d", number2);
+        
+        if (number2==number)
+        {
+            printf("Yes, entered number is perfect number");
+        }
+        else
+        {
+            printf("No, entered number is not a perfect number");
+        }
+        
+        
+    }
+    else
+    {
+        printf("Error : Invalid Input, Enter only positive number");
+    }
+    
+    return 0;
+}
