@@ -1,0 +1,26 @@
+#include<stdio.h>
+#include<math.h>
+
+int main()
+{
+    int number; 
+    int j;
+    //printf("Enter the number: ");
+    scanf("%d", &number);
+    
+    if(number > 0)
+    {
+     for(int i=0; i<number; i++)
+     {
+        j = pow(2, i);
+        printf("%d ", j);
+     }    
+    }
+    
+    else
+    {
+        printf("Error : Number should be an positive number.");
+    }
+    
+    return 0;
+}
