@@ -1,0 +1,22 @@
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+    int base_value;
+    int exponential_value;
+    
+    int result;
+    
+    printf("Enter the base value: ");
+    scanf("%d", &base_value);
+    
+    printf("Enter the exponential value: ");
+    scanf("%d", &exponential_value);
+    
+    for(int i = 0; i <= exponential_value; i++)
+    {
+        result = pow(base_value, i);
+        printf("%d ", result);
+    }
+    return 0;
+}
