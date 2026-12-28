@@ -1,0 +1,60 @@
+#include<stdio.h>
+int main()
+{
+    int i, number, common_difference, terms, ap, gp, hp_term; 
+    
+    float hp;
+    
+   // printf("Enter the First Number 'A': ");
+    scanf("%d", &number);
+    
+   // printf("Enter the Common Difference / Ratio 'R': ");
+    scanf("%d", &common_difference);
+    
+  //  printf("Enter the number of terms 'N': ");
+    scanf("%d", &terms);
+    
+    if (terms > 0)
+    {
+         ap = number;
+    
+    printf("AP = ");
+    
+    for (i = 0; i<terms; i++)
+    {
+        printf("%d, ", ap);
+        ap = ap + common_difference;
+    }
+    
+    gp = number;
+    
+    printf("\nGP = ");
+   
+    for(i=0; i<terms; i++)
+    {
+        printf("%d, ", gp);
+        gp = gp * common_difference;
+    } 
+    
+    hp_term = number;
+    
+    printf("\nHP = ");
+    
+    for(i=0; i<terms; i++)
+    {
+        hp = 1.0/hp_term;
+        printf("%.6f ", hp);
+        
+        hp_term = hp_term + common_difference;
+    }
+        
+    }
+    
+    else
+    {
+        printf("Invalid input");
+    }
+    
+   
+    return 0; 
+}
